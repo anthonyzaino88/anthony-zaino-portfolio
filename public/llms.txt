@@ -1,0 +1,34 @@
+# Anthony Zaino
+
+> Web developer with six years building and maintaining fast, search-friendly
+> business websites, WordPress/CMS platforms, and full-stack applications.
+> Based in Jacksonville, FL; available remote. Front-end, technical SEO,
+> performance, analytics, and product development.
+
+## Summary
+
+Anthony Zaino is a web developer who bridges marketing and engineering. From
+2022 to 2025 he was the primary web developer in the marketing department at
+S&P USA Ventilation Systems, supporting corporate sites across the US and
+Canada. He also builds his own products, including Odds on Deck (a full-stack
+sports-analytics platform) and Kids Color Station (an SEO-driven content site).
+
+## Selected results
+
+- 6 years building for the web, professionally.
+- +80% organic search visibility at S&P USA via technical SEO and Core Web Vitals.
+- 90% API cost reduction on Odds on Deck through batched fetches and caching.
+- Citrus Kings Hockey site: live and maintained for 8+ years.
+
+## Capabilities
+
+- Front-end: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Web Components.
+- CMS and marketing sites: WordPress, Elementor, WPForms, Yoast, HubSpot CMS.
+- SEO, performance, analytics: technical SEO, Core Web Vitals, structured data, GA4, Search Console.
+- Backend and data: Node.js, REST APIs, Supabase, Firebase, PostgreSQL, Prisma.
+
+## Contact
+
+- Email: zainodev88@gmail.com
+- LinkedIn: https://www.linkedin.com/in/anthony-zaino-89411174
+- GitHub: https://github.com/anthonyzaino88
